@@ -29,6 +29,8 @@
         </div>
         <div id="frame" class="frame hidden">
           <img id="shot" alt="" />
+          <!-- HTML-clone steps render here. No allow-scripts: the snapshot can't run code. -->
+          <iframe id="page" class="hidden" sandbox="allow-same-origin" title="Recorded page"></iframe>
           <button id="hotspot" class="hotspot" aria-label="Next step"></button>
           <div id="tooltip" class="tooltip"></div>
         </div>
