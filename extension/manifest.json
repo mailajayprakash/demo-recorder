@@ -1,9 +1,9 @@
 {
   "manifest_version": 3,
   "name": "Demo Recorder",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Record clicks on any page and turn them into an interactive, click-through product demo.",
-  "permissions": ["activeTab", "storage", "scripting", "downloads", "tabs"],
+  "permissions": ["activeTab", "storage", "scripting", "downloads", "tabs", "unlimitedStorage"],
   "host_permissions": ["<all_urls>"],
   "background": { "service_worker": "background.js" },
   "action": { "default_popup": "popup.html", "default_title": "Demo Recorder" },
