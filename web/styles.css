@@ -30,6 +30,9 @@ aside { width: 280px; overflow: auto; background: #fff; border-right: 1px solid 
 .frame { position: relative; max-width: 100%; max-height: calc(100vh - 160px); box-shadow: 0 20px 50px rgba(17, 24, 39, 0.18); border-radius: 12px; overflow: hidden; background: #fff; }
 .frame img { display: block; max-width: 100%; max-height: calc(100vh - 160px); }
 .frame.editing { cursor: crosshair; }
+.frame iframe { display: block; border: 0; transform-origin: 0 0; background: #fff; }
+.hotspot, .tooltip { z-index: 2; }
+.hotspot { pointer-events: auto; }
 
 .hotspot { position: absolute; width: 28px; height: 28px; margin: -14px 0 0 -14px; border-radius: 50%; border: 0; background: var(--accent); cursor: pointer; }
 .hotspot::after { content: ""; position: absolute; inset: -8px; border-radius: 50%; border: 3px solid var(--accent); animation: pulse 1.4s ease-out infinite; }
